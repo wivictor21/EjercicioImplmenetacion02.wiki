@@ -81,9 +81,6 @@ Esta clase es creada para identificar las redes sociales que puede tener un stre
 1. **_nombre:String_**: Éste atributo sirve para indicar el nombre que tendra el la red social.
 1. **_sitioWeb:String_**: Éste atributo sirve para indicar el link de la red social del streamer.
 
-## Audiencia:
-Esta clase es creada para identificar la audiencia que puede tener un stream.
-
 ## Stream:
 Esta clase es creada para identificar los diversos streams que puede tener la un canal.
 
@@ -105,3 +102,6 @@ Esta clase es creada para identificar las categorias que puede llegar a tener un
 1. **_nombre:String_**: Éste atributo sirve para indicar el nombre que tendra el la categoria.
 1. **_descripcion:String_**: Éste atributo sirve para indicar la descripcion de la categoria.
 1. **_imagen:String_**: Éste atributo sirve para indicar la imagen que tengra la categoria.
+
+## Audiencia:
+Esta clase es creada para identificar la audiencia que puede tener un stream.
